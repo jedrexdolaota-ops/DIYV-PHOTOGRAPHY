@@ -1,0 +1,10 @@
+@import url("./style.css?v=site-logo-2");
+
+.booking-card {
+  margin: 1rem 0;
+  padding: 1.25rem;
+}
+
+.booking-card p {
+  margin: 0.5rem 0;
+}

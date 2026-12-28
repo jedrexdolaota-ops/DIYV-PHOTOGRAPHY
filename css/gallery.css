@@ -1,0 +1,7 @@
+@import url("./style.css?v=site-logo-2");
+
+.gallery-admin-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1rem;
+}

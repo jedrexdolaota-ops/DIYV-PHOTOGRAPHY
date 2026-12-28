@@ -1,0 +1,239 @@
+@import url("./style.css?v=site-logo-2");
+
+.contact-hero {
+  padding-bottom: 3.5rem;
+}
+
+.contact-hero h1 {
+  margin-top: 0.45rem;
+}
+
+.contact-eyebrow {
+  color: var(--primary-ink) !important;
+  font-size: 0.75rem !important;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.contact-section {
+  padding-top: 2rem;
+  padding-bottom: 5rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: clamp(2rem, 6vw, 5rem);
+}
+
+.contact-details {
+  padding: 1.25rem 0;
+}
+
+.contact-details > h2,
+.contact-form-card > h2 {
+  margin-bottom: 0.75rem;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+}
+
+.contact-intro,
+.contact-form-intro {
+  color: var(--fg-muted);
+}
+
+.contact-info-list {
+  margin-top: 2rem;
+}
+
+.contact-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin: 0;
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.contact-info-icon {
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex: 0 0 2.75rem;
+  place-items: center;
+  border: 1px solid var(--border);
+  color: var(--primary-ink);
+  font-size: 1.1rem;
+}
+
+.contact-info-item h3 {
+  margin-bottom: 0.25rem;
+  color: var(--fg-muted);
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.contact-info-item p,
+.contact-info-item a {
+  font-size: 0.95rem;
+  overflow-wrap: anywhere;
+}
+
+.contact-info-item a:hover {
+  color: var(--primary-ink);
+}
+
+.contact-booking-link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  border-left: 2px solid var(--primary);
+  background: var(--bg-card);
+}
+
+.contact-booking-link span {
+  color: var(--fg-muted);
+  font-size: 0.85rem;
+}
+
+.contact-booking-link strong {
+  color: var(--primary-ink);
+  font-size: 0.9rem;
+}
+
+.contact-form-card {
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+.contact-form-card > .section-tag {
+  margin-bottom: 0.35rem;
+}
+
+.contact-form-card > h2 {
+  font-size: clamp(1.6rem, 3vw, 2rem);
+}
+
+.contact-form-intro {
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.contact-form .form-group {
+  gap: 0.4rem;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  border-color: var(--border);
+  background: var(--bg);
+}
+
+.contact-form textarea {
+  min-height: 9rem;
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  border-color: var(--primary);
+}
+
+.contact-form .field-invalid input,
+.contact-form .field-invalid select,
+.contact-form .field-invalid textarea {
+  border-color: hsl(0, 60%, 55%);
+}
+
+.contact-form .form-error {
+  min-height: 0;
+  margin: 0;
+}
+
+.contact-form .form-error:not(:empty) {
+  display: block;
+}
+
+.contact-message-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.contact-character-count {
+  margin-left: auto;
+  color: var(--fg-muted);
+  font-size: 0.75rem;
+}
+
+.contact-form-status {
+  min-height: 1.25rem;
+  color: var(--primary-ink);
+  font-size: 0.85rem;
+}
+
+.contact-form-status:empty {
+  display: none;
+}
+
+.contact-privacy-note {
+  color: var(--fg-muted);
+  font-size: 0.75rem;
+  text-align: center;
+}
+
+.contact-form button[disabled] {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.contact-section + .footer,
+body > .footer {
+  margin-top: 0;
+}
+
+.footer-col h2 {
+  margin-bottom: 1rem;
+  color: var(--fg-muted);
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 800px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .contact-details {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-section {
+    padding-bottom: 3rem;
+  }
+
+  .contact-form-card {
+    padding: 1.25rem;
+  }
+
+  .contact-info-item {
+    padding: 1rem 0;
+  }
+}

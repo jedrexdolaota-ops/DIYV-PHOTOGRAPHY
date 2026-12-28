@@ -1,0 +1,12 @@
+flowchart LR
+    Browser[Browser]
+    PHP[PHP presentation layer\nXAMPP Apache]
+    API[FastAPI REST API\nJWT, Pydantic, RBAC]
+    DB[(MySQL\nphotography_db)]
+    Files[PHP-managed image uploads\nuploads/]
+
+    Browser -->|HTML forms + CSRF session cookie| PHP
+    PHP -->|HTTP/JSON + Authorization: Bearer JWT| API
+    API -->|Parameterized SQL| DB
+    PHP -->|Validated JPG/PNG/WebP uploads| Files
+    PHP -->|Image path metadata via API| API

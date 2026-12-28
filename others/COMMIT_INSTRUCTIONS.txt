@@ -1,0 +1,12 @@
+Git not found in this environment. To commit the changes locally, run:
+
+```bash
+# from project root
+git init               # if repo not initialized
+git add .
+git commit -m "Fix: nav duplicates, restore booking/admin flows; add Playwright smoke tests; CSS refactor"
+```
+
+Then push to your remote as usual (e.g., `git remote add origin <url>` then `git push -u origin main`).
+
+If you want me to run the commit here, install Git in the environment or run the commands above locally.
